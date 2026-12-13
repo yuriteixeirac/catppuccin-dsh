@@ -1,0 +1,3 @@
+- insert:
+    - id: catppuccin-theme
+      name: '@local/catppuccin-theme'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Catppuccin theme",
+    "description": "Paints the Web client with Catppuccin: Latte in light mode, Mocha in dark mode. It adds no Catppuccin entry to the Appearance list; keep using Settings > General > Appearance to choose Light, Dark, or System and the palette follows it. Surfaces, text, borders, code blocks, and syntax highlighting are recolored. To restore the stock palette, turn off or remove \"Catppuccin theme\" in Settings > Plugins.",
+    "detail": "docs/DETAIL.md"
+  }
+}

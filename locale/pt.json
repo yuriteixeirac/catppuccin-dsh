@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tema Catppuccin",
+    "description": "Aplica o Catppuccin no cliente Web: Latte no modo claro e Mocha no modo escuro. Não adiciona uma opção Catppuccin em Aparência; continue usando Configurações > Geral > Aparência para escolher Claro, Escuro ou Sistema, e a paleta segue essa escolha. Superfícies, texto, bordas, blocos de código e realce de sintaxe são recoloridos. Para voltar à paleta original, desative ou remova \"Tema Catppuccin\" em Configurações > Plugins.",
+    "detail": "docs/DETAIL.pt.md"
+  }
+}
